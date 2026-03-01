@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOPEASY - Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#F97316',
+                        secondary: '#22C55E',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 min-h-screen flex flex-col">
+    
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-orange-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-shopping-bag text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-primary to-orange-600 bg-clip-text text-transparent">SHOPEASY</span>
+                </a>
+                
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="homepage1.html" class="text-gray-700 hover:text-primary transition font-medium">Shop</a>
+                    <a href="homepage2.html" class="text-gray-700 hover:text-primary transition font-medium">Categories</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-primary transition font-medium">Contact</a>
+                    <a href="faq.html" class="text-gray-700 hover:text-primary transition font-medium">FAQ</a>
+                </div>
+                
+                <div class="flex items-center gap-4">
+                    <a href="cart1.html" class="relative p-2 text-gray-700 hover:text-primary transition">
+                        <i class="fas fa-shopping-cart text-xl"></i>
+                        <span class="cart-badge absolute -top-1 -right-1 w-5 h-5 bg-primary text-white text-xs rounded-full flex items-center justify-center hidden">0</span>
+                    </a>
+                    <button onclick="MobileNav.toggle()" class="md:hidden p-2 text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-3 space-y-2">
+                <a href="homepage1.html" class="block py-2 text-gray-700 hover:text-primary">Shop</a>
+                <a href="homepage2.html" class="block py-2 text-gray-700 hover:text-primary">Categories</a>
+                <a href="contact.html" class="block py-2 text-gray-700 hover:text-primary">Contact</a>
+                <a href="faq.html" class="block py-2 text-gray-700 hover:text-primary">FAQ</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-16 flex-grow flex items-center justify-center py-12 px-4">
+        <div class="w-full max-w-md">
+            <!-- Login Card -->
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+                <!-- Header -->
+                <div class="bg-gradient-to-r from-primary to-orange-600 p-8 text-center">
+                    <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user text-white text-2xl"></i>
+                    </div>
+                    <h1 class="text-2xl font-bold text-white">Welcome Back!</h1>
+                    <p class="text-orange-100 mt-1">Sign in to your SHOPEASY account</p>
+                </div>
+                
+                <!-- Form -->
+                <div class="p-8">
+                    <form id="login-form" class="space-y-5">
+                        <!-- Email -->
+                        <div>
+                            <label for="login-email" class="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                            <div class="relative">
+                                <span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">
+                                    <i class="fas fa-envelope"></i>
+                                </span>
+                                <input type="email" id="login-email" 
+                                       class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition"
+                                       placeholder="Enter your email">
+                            </div>
+                            <p id="login-email-error" class="hidden text-red-500 text-sm mt-1"></p>
+                        </div>
+                        
+                        <!-- Password -->
+                        <div>
+                            <label for="login-password" class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+                            <div class="relative">
+                                <span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">
+                                    <i class="fas fa-lock"></i>
+                                </span>
+                                <input type="password" id="login-password" 
+                                       class="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-primary transition"
+                                       placeholder="Enter your password">
+                            </div>
+                            <p id="login-password-error" class="hidden text-red-500 text-sm mt-1"></p>
+                        </div>
+                        
+                        <!-- Remember & Forgot -->
+                        <div class="flex items-center justify-between">
+                            <label class="flex items-center gap-2 cursor-pointer">
+                                <input type="checkbox" class="w-4 h-4 text-primary border-gray-300 rounded focus:ring-primary">
+                                <span class="text-sm text-gray-600">Remember me</span>
+                            </label>
+                            <a href="#" class="text-sm text-primary hover:text-orange-600 transition">Forgot password?</a>
+                        </div>
+                        
+                        <!-- Submit Button -->
+                        <button type="submit" 
+                                class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-orange-600 transition transform hover:-translate-y-0.5 shadow-lg hover:shadow-xl">
+                            Sign In
+                        </button>
+                    </form>
+                    
+                    <!-- Divider -->
+                    <div class="relative my-6">
+                        <div class="absolute inset-0 flex items-center">
+                            <div class="w-full border-t border-gray-200"></div>
+                        </div>
+                        <div class="relative flex justify-center">
+                            <span class="bg-white px-4 text-gray-500 text-sm">Or continue with</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Social Login -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <button onclick="googleLogin()" 
+                                class="flex items-center justify-center gap-2 border border-gray-300 py-3 rounded-lg hover:bg-gray-50 transition">
+                            <i class="fab fa-google text-red-500"></i>
+                            <span class="text-sm font-medium text-gray-700">Google</span>
+                        </button>
+                        <button onclick="facebookLogin()" 
+                                class="flex items-center justify-center gap-2 border border-gray-300 py-3 rounded-lg hover:bg-gray-50 transition">
+                            <i class="fab fa-facebook text-blue-600"></i>
+                            <span class="text-sm font-medium text-gray-700">Facebook</span>
+                        </button>
+                    </div>
+                    
+                    <!-- Sign Up Link -->
+                    <p class="text-center mt-6 text-gray-600">
+                        Don't have an account? 
+                        <a href="signup.html" class="text-primary hover:text-orange-600 font-semibold transition">Sign Up</a>
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Back to Home -->
+            <div class="text-center mt-6">
+                <a href="index.html" class="text-gray-500 hover:text-primary transition flex items-center justify-center gap-2">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Home
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-gray-400 text-sm">&copy; 2024 SHOPEASY. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

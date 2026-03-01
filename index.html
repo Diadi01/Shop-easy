@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOPEASY - Welcome</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#F97316',
+                        secondary: '#22C55E',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(249, 115, 22, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(249, 115, 22, 0.6); }
+        }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+        .animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-orange-50 via-white to-green-50 min-h-screen">
+    
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-orange-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-shopping-bag text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-primary to-orange-600 bg-clip-text text-transparent">SHOPEASY</span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="homepage1.html" class="text-gray-700 hover:text-primary transition font-medium">Shop</a>
+                    <a href="homepage2.html" class="text-gray-700 hover:text-primary transition font-medium">Categories</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-primary transition font-medium">Contact</a>
+                    <a href="faq.html" class="text-gray-700 hover:text-primary transition font-medium">FAQ</a>
+                </div>
+                
+                <!-- Right Side -->
+                <div class="flex items-center gap-4">
+                    <a href="cart1.html" class="relative p-2 text-gray-700 hover:text-primary transition">
+                        <i class="fas fa-shopping-cart text-xl"></i>
+                        <span class="cart-badge absolute -top-1 -right-1 w-5 h-5 bg-primary text-white text-xs rounded-full flex items-center justify-center hidden">0</span>
+                    </a>
+                    <a href="login.html" class="auth-link hidden md:block bg-primary text-white px-5 py-2 rounded-full hover:bg-orange-600 transition font-medium">
+                        Login
+                    </a>
+                    <!-- Mobile Menu Button -->
+                    <button onclick="MobileNav.toggle()" class="md:hidden p-2 text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-3 space-y-2">
+                <a href="homepage1.html" class="block py-2 text-gray-700 hover:text-primary">Shop</a>
+                <a href="homepage2.html" class="block py-2 text-gray-700 hover:text-primary">Categories</a>
+                <a href="contact.html" class="block py-2 text-gray-700 hover:text-primary">Contact</a>
+                <a href="faq.html" class="block py-2 text-gray-700 hover:text-primary">FAQ</a>
+                <a href="login.html" class="auth-link block py-2 text-primary font-medium">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="pt-16">
+        <section class="min-h-screen flex items-center justify-center px-4 py-12">
+            <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="text-center md:text-left">
+                    <div class="inline-flex items-center gap-2 bg-orange-100 text-primary px-4 py-2 rounded-full text-sm font-medium mb-6">
+                        <i class="fas fa-star"></i>
+                        <span>Fresh Products Delivered to Your Door</span>
+                    </div>
+                    
+                    <h1 class="text-5xl md:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                        Welcome to <span class="text-primary">SHOPEASY</span>
+                    </h1>
+                    
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Your one-stop destination for fresh groceries, dairy, bakery items, and more. Shop with ease and get everything delivered to your doorstep!
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="homepage1.html" class="animate-pulse-glow bg-primary text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-orange-600 transition transform hover:-translate-y-1 flex items-center justify-center gap-2">
+                            <i class="fas fa-store"></i>
+                            Enter Store
+                        </a>
+                        <a href="homepage2.html" class="bg-white text-primary border-2 border-primary px-8 py-4 rounded-full text-lg font-semibold hover:bg-orange-50 transition flex items-center justify-center gap-2">
+                            <i class="fas fa-th-large"></i>
+                            Browse Categories
+                        </a>
+                    </div>
+                    
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-6 mt-12 pt-8 border-t border-gray-200">
+                        <div>
+                            <p class="text-3xl font-bold text-primary">10K+</p>
+                            <p class="text-gray-500 text-sm">Happy Customers</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-bold text-secondary">500+</p>
+                            <p class="text-gray-500 text-sm">Products</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-bold text-primary">24h</p>
+                            <p class="text-gray-500 text-sm">Fast Delivery</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Content - Animated Illustration -->
+                <div class="relative hidden md:block">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-secondary/20 rounded-3xl transform rotate-3"></div>
+                    <div class="relative bg-white rounded-3xl shadow-2xl p-8 animate-float">
+                        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600" 
+                             alt="Fresh groceries" 
+                             class="w-full h-80 object-cover rounded-2xl mb-6">
+                        
+                        <!-- Floating Cards -->
+                        <div class="absolute -left-8 top-1/4 bg-white rounded-xl shadow-lg p-4 animate-float" style="animation-delay: 0.5s;">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-leaf text-secondary text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">100% Fresh</p>
+                                    <p class="text-sm text-gray-500">Organic Products</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="absolute -right-4 bottom-1/4 bg-white rounded-xl shadow-lg p-4 animate-float" style="animation-delay: 1s;">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-shipping-fast text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Free Delivery</p>
+                                    <p class="text-sm text-gray-500">On orders $50+</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Features Section -->
+        <section class="bg-white py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Why Choose SHOPEASY?</h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">We provide the best shopping experience with quality products and excellent service.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-4 gap-8">
+                    <div class="text-center p-6 rounded-2xl hover:shadow-xl transition duration-300">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-apple-alt text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-2">Fresh Products</h3>
+                        <p class="text-gray-500 text-sm">Quality guaranteed on all fresh items</p>
+                    </div>
+                    
+                    <div class="text-center p-6 rounded-2xl hover:shadow-xl transition duration-300">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-truck text-secondary text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-2">Fast Delivery</h3>
+                        <p class="text-gray-500 text-sm">Same day delivery available</p>
+                    </div>
+                    
+                    <div class="text-center p-6 rounded-2xl hover:shadow-xl transition duration-300">
+                        <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-tags text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-2">Best Prices</h3>
+                        <p class="text-gray-500 text-sm">Competitive prices on all items</p>
+                    </div>
+                    
+                    <div class="text-center p-6 rounded-2xl hover:shadow-xl transition duration-300">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-headset text-secondary text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-800 mb-2">24/7 Support</h3>
+                        <p class="text-gray-500 text-sm">Always here to help you</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CTA Section -->
+        <section class="py-20 px-4">
+            <div class="max-w-4xl mx-auto bg-gradient-to-r from-primary to-orange-600 rounded-3xl p-12 text-center text-white">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Ready to Start Shopping?</h2>
+                <p class="text-orange-100 mb-8 text-lg">Join thousands of satisfied customers and experience the easiest way to shop for groceries.</p>
+                <a href="homepage1.html" class="inline-block bg-white text-primary px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition transform hover:-translate-y-1">
+                    Start Shopping Now
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-shopping-bag text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold">SHOPEASY</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Your trusted online grocery store for fresh and quality products.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="homepage1.html" class="hover:text-primary transition">Shop</a></li>
+                        <li><a href="homepage2.html" class="hover:text-primary transition">Categories</a></li>
+                        <li><a href="about.html" class="hover:text-primary transition">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Customer Service</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="faq.html" class="hover:text-primary transition">FAQ</a></li>
+                        <li><a href="chatbot.html" class="hover:text-primary transition">Live Chat</a></li>
+                        <li><a href="shipping.html" class="hover:text-primary transition">Shipping Info</a></li>
+                        <li><a href="returns.html" class="hover:text-primary transition">Returns</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Connect With Us</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2024 SHOPEASY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

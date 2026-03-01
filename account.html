@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOPEASY - My Account</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#F97316',
+                        secondary: '#22C55E',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-orange-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-shopping-bag text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-primary to-orange-600 bg-clip-text text-transparent">SHOPEASY</span>
+                </a>
+                
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="homepage1.html" class="text-gray-700 hover:text-primary transition font-medium">Shop</a>
+                    <a href="homepage2.html" class="text-gray-700 hover:text-primary transition font-medium">Categories</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-primary transition font-medium">Contact</a>
+                    <a href="faq.html" class="text-gray-700 hover:text-primary transition font-medium">FAQ</a>
+                </div>
+                
+                <div class="flex items-center gap-4">
+                    <a href="cart1.html" class="relative p-2 text-gray-700 hover:text-primary transition">
+                        <i class="fas fa-shopping-cart text-xl"></i>
+                        <span class="cart-badge absolute -top-1 -right-1 w-5 h-5 bg-primary text-white text-xs rounded-full flex items-center justify-center hidden">0</span>
+                    </a>
+                    <a href="account.html" class="hidden md:flex items-center gap-2 text-primary transition">
+                        <i class="fas fa-user-circle text-xl"></i>
+                    </a>
+                    <button onclick="MobileNav.toggle()" class="md:hidden p-2 text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-3 space-y-2">
+                <a href="homepage1.html" class="block py-2 text-gray-700 hover:text-primary">Shop</a>
+                <a href="homepage2.html" class="block py-2 text-gray-700 hover:text-primary">Categories</a>
+                <a href="contact.html" class="block py-2 text-gray-700 hover:text-primary">Contact</a>
+                <a href="faq.html" class="block py-2 text-gray-700 hover:text-primary">FAQ</a>
+                <a href="account.html" class="block py-2 text-primary font-medium">Account</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-16">
+        <!-- Header -->
+        <section class="bg-gradient-to-r from-primary to-orange-600 text-white py-8">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h1 class="text-3xl font-bold">My Account</h1>
+                <p class="text-orange-100 mt-1">Manage your profile and orders</p>
+            </div>
+        </section>
+
+        <!-- Account Content -->
+        <section class="py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-4 gap-8">
+                    <!-- Sidebar -->
+                    <div class="lg:col-span-1">
+                        <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                            <!-- User Info -->
+                            <div class="bg-gradient-to-br from-primary to-orange-600 p-6 text-center text-white">
+                                <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <i class="fas fa-user text-4xl"></i>
+                                </div>
+                                <h2 class="user-name text-xl font-bold">User Name</h2>
+                                <p class="text-orange-100 text-sm mt-1">SHOPEASY Member</p>
+                            </div>
+                            
+                            <!-- Navigation -->
+                            <nav class="p-4">
+                                <a href="#profile" class="flex items-center gap-3 px-4 py-3 bg-orange-50 text-primary rounded-lg font-medium">
+                                    <i class="fas fa-user-circle"></i>
+                                    Profile
+                                </a>
+                                <a href="#orders" class="flex items-center gap-3 px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-lg transition mt-1">
+                                    <i class="fas fa-shopping-bag"></i>
+                                    Orders
+                                </a>
+                                <a href="cart1.html" class="flex items-center gap-3 px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-lg transition mt-1">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    Cart
+                                </a>
+                                <a href="chatbot.html" class="flex items-center gap-3 px-4 py-3 text-gray-700 hover:bg-gray-50 rounded-lg transition mt-1">
+                                    <i class="fas fa-headset"></i>
+                                    Support
+                                </a>
+                                <button onclick="Auth.logout()" class="w-full flex items-center gap-3 px-4 py-3 text-red-500 hover:bg-red-50 rounded-lg transition mt-4">
+                                    <i class="fas fa-sign-out-alt"></i>
+                                    Logout
+                                </button>
+                            </nav>
+                        </div>
+                    </div>
+                    
+                    <!-- Main Panel -->
+                    <div class="lg:col-span-3 space-y-8">
+                        <!-- Profile Card -->
+                        <div id="profile" class="bg-white rounded-2xl shadow-lg p-6">
+                            <div class="flex items-center justify-between mb-6">
+                                <h2 class="text-xl font-semibold text-gray-800">Profile Information</h2>
+                                <button class="text-primary hover:text-orange-600 font-medium">
+                                    <i class="fas fa-edit mr-1"></i> Edit
+                                </button>
+                            </div>
+                            
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-500 mb-1">Full Name</label>
+                                    <p class="user-name text-gray-800 font-medium">-</p>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-500 mb-1">Email</label>
+                                    <p id="user-email" class="text-gray-800 font-medium">-</p>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-500 mb-1">Phone</label>
+                                    <p class="text-gray-800 font-medium">Not added yet</p>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-500 mb-1">Member Since</label>
+                                    <p id="member-since" class="text-gray-800 font-medium">-</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Orders Card -->
+                        <div id="orders" class="bg-white rounded-2xl shadow-lg p-6">
+                            <div class="flex items-center justify-between mb-6">
+                                <h2 class="text-xl font-semibold text-gray-800">Recent Orders</h2>
+                                <a href="#" class="text-primary hover:text-orange-600 font-medium">View All</a>
+                            </div>
+                            
+                            <div id="orders-list" class="space-y-4">
+                                <div class="text-center py-8 text-gray-500">
+                                    <i class="fas fa-shopping-bag text-4xl mb-3 text-gray-300"></i>
+                                    <p>No orders yet</p>
+                                    <a href="homepage1.html" class="text-primary hover:underline mt-2 inline-block">Start Shopping</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Quick Actions -->
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <a href="homepage1.html" class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition text-center group">
+                                <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:bg-primary transition">
+                                    <i class="fas fa-store text-primary group-hover:text-white transition"></i>
+                                </div>
+                                <h3 class="font-semibold text-gray-800">Shop Now</h3>
+                                <p class="text-sm text-gray-500 mt-1">Browse products</p>
+                            </a>
+                            
+                            <a href="cart1.html" class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition text-center group">
+                                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:bg-secondary transition">
+                                    <i class="fas fa-shopping-cart text-secondary group-hover:text-white transition"></i>
+                                </div>
+                                <h3 class="font-semibold text-gray-800">My Cart</h3>
+                                <p class="text-sm text-gray-500 mt-1">View cart items</p>
+                            </a>
+                            
+                            <a href="chatbot.html" class="bg-white rounded-xl shadow-md p-6 hover:shadow-lg transition text-center group">
+                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:bg-blue-500 transition">
+                                    <i class="fas fa-headset text-blue-500 group-hover:text-white transition"></i>
+                                </div>
+                                <h3 class="font-semibold text-gray-800">Get Help</h3>
+                                <p class="text-sm text-gray-500 mt-1">Chat with support</p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-shopping-bag text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold">SHOPEASY</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Your trusted online grocery store.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="homepage1.html" class="hover:text-primary transition">Shop</a></li>
+                        <li><a href="homepage2.html" class="hover:text-primary transition">Categories</a></li>
+                        <li><a href="cart1.html" class="hover:text-primary transition">Cart</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="faq.html" class="hover:text-primary transition">FAQ</a></li>
+                        <li><a href="chatbot.html" class="hover:text-primary transition">Live Chat</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2024 SHOPEASY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Load user data on account page
+        document.addEventListener('DOMContentLoaded', function() {
+            const session = Auth.getSession();
+            if (!session) {
+                showToast('Please login to view your account', 'error');
+                setTimeout(() => window.location.href = 'login.html', 1500);
+                return;
+            }
+            
+            // Update user info
+            document.querySelectorAll('.user-name').forEach(el => el.textContent = session.name);
+            document.getElementById('user-email').textContent = session.email;
+            document.getElementById('member-since').textContent = new Date(session.loggedInAt).toLocaleDateString();
+            
+            // Load orders
+            const orders = JSON.parse(localStorage.getItem('shopeasy_orders') || '[]');
+            const ordersList = document.getElementById('orders-list');
+            
+            if (orders.length > 0) {
+                ordersList.innerHTML = orders.slice(-3).reverse().map(order => `
+                    <div class="border rounded-xl p-4 hover:shadow-md transition">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-semibold text-gray-800">Order #${order.id.slice(-8)}</span>
+                            <span class="text-sm text-green-600 bg-green-100 px-3 py-1 rounded-full">${order.status}</span>
+                        </div>
+                        <p class="text-sm text-gray-500">${new Date(order.date).toLocaleDateString()}</p>
+                        <p class="text-primary font-semibold mt-2">$${order.total.toFixed(2)}</p>
+                    </div>
+                `).join('');
+            }
+        });
+    </script>
+</body>
+</html>

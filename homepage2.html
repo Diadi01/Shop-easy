@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOPEASY - All Pages</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#F97316',
+                        secondary: '#22C55E',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up { animation: fadeInUp 0.6s ease-out forwards; }
+        .page-card:hover { transform: translateY(-8px); }
+        .page-card:hover .page-icon { transform: scale(1.1) rotate(5deg); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-orange-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-shopping-bag text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-primary to-orange-600 bg-clip-text text-transparent">SHOPEASY</span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="homepage1.html" class="text-gray-700 hover:text-primary transition font-medium">Shop</a>
+                    <a href="homepage2.html" class="text-primary font-medium">Categories</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-primary transition font-medium">Contact</a>
+                    <a href="faq.html" class="text-gray-700 hover:text-primary transition font-medium">FAQ</a>
+                </div>
+                
+                <!-- Right Side -->
+                <div class="flex items-center gap-4">
+                    <a href="cart1.html" class="relative p-2 text-gray-700 hover:text-primary transition">
+                        <i class="fas fa-shopping-cart text-xl"></i>
+                        <span class="cart-badge absolute -top-1 -right-1 w-5 h-5 bg-primary text-white text-xs rounded-full flex items-center justify-center hidden">0</span>
+                    </a>
+                    <a href="account.html" class="hidden md:flex items-center gap-2 text-gray-700 hover:text-primary transition">
+                        <i class="fas fa-user-circle text-xl"></i>
+                        <span class="user-name">Account</span>
+                    </a>
+                    <button onclick="MobileNav.toggle()" class="md:hidden p-2 text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-3 space-y-2">
+                <a href="homepage1.html" class="block py-2 text-gray-700 hover:text-primary">Shop</a>
+                <a href="homepage2.html" class="block py-2 text-primary font-medium">Categories</a>
+                <a href="contact.html" class="block py-2 text-gray-700 hover:text-primary">Contact</a>
+                <a href="faq.html" class="block py-2 text-gray-700 hover:text-primary">FAQ</a>
+                <a href="account.html" class="block py-2 text-gray-700 hover:text-primary">Account</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-16">
+        <!-- Header Section -->
+        <section class="bg-gradient-to-br from-primary to-orange-600 text-white py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Explore SHOPEASY</h1>
+                <p class="text-xl text-orange-100 max-w-2xl mx-auto">
+                    Navigate through all our pages and discover everything we have to offer
+                </p>
+            </div>
+        </section>
+
+        <!-- Product Categories Section -->
+        <section class="py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center gap-3 mb-10">
+                    <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center">
+                        <i class="fas fa-th-large text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-900">Product Categories</h2>
+                        <p class="text-gray-500">Browse our wide selection of products</p>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <!-- Dairy -->
+                    <a href="dairy.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group">
+                        <div class="page-icon w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-cheese text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Dairy</h3>
+                        <p class="text-gray-500 text-sm">Milk, Cheese, Yogurt</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Vegetables -->
+                    <a href="vegetables.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group">
+                        <div class="page-icon w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-carrot text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Vegetables</h3>
+                        <p class="text-gray-500 text-sm">Fresh & Organic</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Bread -->
+                    <a href="bread.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group">
+                        <div class="page-icon w-16 h-16 bg-yellow-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-bread-slice text-yellow-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Bread</h3>
+                        <p class="text-gray-500 text-sm">Freshly Baked Daily</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Cakes & Desserts -->
+                    <a href="cakes-desserts.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group">
+                        <div class="page-icon w-16 h-16 bg-pink-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-birthday-cake text-pink-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Cakes & Desserts</h3>
+                        <p class="text-gray-500 text-sm">Sweet Treats</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Fruits -->
+                    <a href="fruits.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group">
+                        <div class="page-icon w-16 h-16 bg-red-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-apple-alt text-red-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Fruits</h3>
+                        <p class="text-gray-500 text-sm">Fresh & Seasonal</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Frozen Meat -->
+                    <a href="frozen-meat.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group">
+                        <div class="page-icon w-16 h-16 bg-red-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-drumstick-bite text-red-700 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Frozen Meat</h3>
+                        <p class="text-gray-500 text-sm">Chicken, Beef, Turkey</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Frozen Fish -->
+                    <a href="frozen-fish.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group">
+                        <div class="page-icon w-16 h-16 bg-cyan-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-fish text-cyan-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Frozen Fish</h3>
+                        <p class="text-gray-500 text-sm">Salmon, Tuna, Cod</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Explore</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Account & Shopping Section -->
+        <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center gap-3 mb-10">
+                    <div class="w-12 h-12 bg-secondary rounded-xl flex items-center justify-center">
+                        <i class="fas fa-user text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-900">Account & Shopping</h2>
+                        <p class="text-gray-500">Manage your account and orders</p>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <!-- Login -->
+                    <a href="login.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                        <div class="page-icon w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-sign-in-alt text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Login</h3>
+                        <p class="text-gray-500 text-sm">Access your account</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Go to Page</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Signup -->
+                    <a href="signup.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                        <div class="page-icon w-16 h-16 bg-indigo-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-user-plus text-indigo-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Sign Up</h3>
+                        <p class="text-gray-500 text-sm">Create new account</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Go to Page</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Account -->
+                    <a href="account.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                        <div class="page-icon w-16 h-16 bg-teal-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-id-card text-teal-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">My Account</h3>
+                        <p class="text-gray-500 text-sm">View profile & orders</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Go to Page</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Cart 1 -->
+                    <a href="cart1.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                        <div class="page-icon w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-shopping-cart text-orange-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Cart (Card)</h3>
+                        <p class="text-gray-500 text-sm">Card-style cart view</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Go to Page</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Cart 2 -->
+                    <a href="cart2.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                        <div class="page-icon w-16 h-16 bg-amber-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-table text-amber-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Cart (Table)</h3>
+                        <p class="text-gray-500 text-sm">Table-style cart view</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Go to Page</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Checkout -->
+                    <a href="checkout.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                        <div class="page-icon w-16 h-16 bg-emerald-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-credit-card text-emerald-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Checkout</h3>
+                        <p class="text-gray-500 text-sm">Complete your order</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Go to Page</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support & Information Section -->
+        <section class="py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center gap-3 mb-10">
+                    <div class="w-12 h-12 bg-blue-500 rounded-xl flex items-center justify-center">
+                        <i class="fas fa-info-circle text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-900">Support & Information</h2>
+                        <p class="text-gray-500">Get help and learn more about us</p>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <!-- FAQ -->
+                    <a href="faq.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                        <div class="page-icon w-16 h-16 bg-cyan-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-question-circle text-cyan-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">FAQ</h3>
+                        <p class="text-gray-500 text-sm">Common questions</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Go to Page</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Contact -->
+                    <a href="contact.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                        <div class="page-icon w-16 h-16 bg-rose-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-envelope text-rose-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Contact Us</h3>
+                        <p class="text-gray-500 text-sm">Get in touch</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Go to Page</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Chatbot -->
+                    <a href="chatbot.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                        <div class="page-icon w-16 h-16 bg-violet-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-robot text-violet-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Live Chat</h3>
+                        <p class="text-gray-500 text-sm">Chat with our bot</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Go to Page</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Home -->
+                    <a href="index.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                        <div class="page-icon w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-home text-gray-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Home</h3>
+                        <p class="text-gray-500 text-sm">Back to homepage</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Go to Page</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                    
+                    <!-- Shop -->
+                    <a href="homepage1.html" class="page-card bg-white rounded-2xl shadow-md p-6 hover:shadow-2xl transition-all duration-300 group border border-gray-100">
+                        <div class="page-icon w-16 h-16 bg-lime-100 rounded-2xl flex items-center justify-center mb-4 transition-transform duration-300">
+                            <i class="fas fa-store text-lime-600 text-2xl"></i>
+                        </div>
+                        <h3 class="font-semibold text-gray-800 text-lg mb-1">Shop</h3>
+                        <p class="text-gray-500 text-sm">Browse products</p>
+                        <div class="mt-4 flex items-center text-primary text-sm font-medium">
+                            <span>Go to Page</span>
+                            <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Stats -->
+        <section class="py-16 bg-gradient-to-r from-gray-900 to-gray-800 text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <p class="text-4xl font-bold text-primary mb-2">7</p>
+                        <p class="text-gray-400">Product Categories</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl font-bold text-secondary mb-2">42+</p>
+                        <p class="text-gray-400">Products</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl font-bold text-primary mb-2">20</p>
+                        <p class="text-gray-400">Pages</p>
+                    </div>
+                    <div>
+                        <p class="text-4xl font-bold text-secondary mb-2">24/7</p>
+                        <p class="text-gray-400">Support</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-shopping-bag text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold">SHOPEASY</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Your trusted online grocery store for fresh and quality products.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="homepage1.html" class="hover:text-primary transition">Shop</a></li>
+                        <li><a href="homepage2.html" class="hover:text-primary transition">All Pages</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition">Contact</a></li>
+                        <li><a href="faq.html" class="hover:text-primary transition">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Account</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="login.html" class="hover:text-primary transition">Login</a></li>
+                        <li><a href="signup.html" class="hover:text-primary transition">Sign Up</a></li>
+                        <li><a href="account.html" class="hover:text-primary transition">My Account</a></li>
+                        <li><a href="cart1.html" class="hover:text-primary transition">Cart</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Connect With Us</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2024 SHOPEASY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

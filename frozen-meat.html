@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOPEASY - Frozen Meat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#F97316',
+                        secondary: '#22C55E',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary to-orange-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-shopping-bag text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-primary to-orange-600 bg-clip-text text-transparent">SHOPEASY</span>
+                </a>
+                
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="homepage1.html" class="text-gray-700 hover:text-primary transition font-medium">Shop</a>
+                    <a href="homepage2.html" class="text-primary font-medium">Categories</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-primary transition font-medium">Contact</a>
+                    <a href="faq.html" class="text-gray-700 hover:text-primary transition font-medium">FAQ</a>
+                </div>
+                
+                <div class="flex items-center gap-4">
+                    <a href="cart1.html" class="relative p-2 text-gray-700 hover:text-primary transition">
+                        <i class="fas fa-shopping-cart text-xl"></i>
+                        <span class="cart-badge absolute -top-1 -right-1 w-5 h-5 bg-primary text-white text-xs rounded-full flex items-center justify-center hidden">0</span>
+                    </a>
+                    <a href="account.html" class="hidden md:flex items-center gap-2 text-gray-700 hover:text-primary transition">
+                        <i class="fas fa-user-circle text-xl"></i>
+                    </a>
+                    <button onclick="MobileNav.toggle()" class="md:hidden p-2 text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-3 space-y-2">
+                <a href="homepage1.html" class="block py-2 text-gray-700 hover:text-primary">Shop</a>
+                <a href="homepage2.html" class="block py-2 text-primary font-medium">Categories</a>
+                <a href="contact.html" class="block py-2 text-gray-700 hover:text-primary">Contact</a>
+                <a href="faq.html" class="block py-2 text-gray-700 hover:text-primary">FAQ</a>
+                <a href="account.html" class="block py-2 text-gray-700 hover:text-primary">Account</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="pt-16">
+        <!-- Category Header -->
+        <section class="bg-gradient-to-r from-red-700 to-red-800 text-white py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center gap-2 text-red-100 mb-2">
+                    <a href="homepage2.html" class="hover:text-white transition">Categories</a>
+                    <i class="fas fa-chevron-right text-sm"></i>
+                    <span>Frozen Meat</span>
+                </div>
+                <h1 class="text-4xl font-bold mb-2">Frozen Meat</h1>
+                <p class="text-red-100">Premium quality chicken, turkey, and beef</p>
+            </div>
+        </section>
+
+        <!-- Products Grid -->
+        <section class="py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div id="meat-products" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <!-- Products rendered by JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-shopping-bag text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold">SHOPEASY</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Your trusted online grocery store.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Categories</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="dairy.html" class="hover:text-primary transition">Dairy</a></li>
+                        <li><a href="vegetables.html" class="hover:text-primary transition">Vegetables</a></li>
+                        <li><a href="fruits.html" class="hover:text-primary transition">Fruits</a></li>
+                        <li><a href="bread.html" class="hover:text-primary transition">Bread</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="faq.html" class="hover:text-primary transition">FAQ</a></li>
+                        <li><a href="chatbot.html" class="hover:text-primary transition">Live Chat</a></li>
+                        <li><a href="contact.html" class="hover:text-primary transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Connect</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-primary transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400 text-sm">
+                <p>&copy; 2024 SHOPEASY. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
